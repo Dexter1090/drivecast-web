@@ -3,10 +3,13 @@
 body{margin:0;background:#0E0F13;color:#E9EAF0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 main{max-width:720px;margin:0 auto;padding:48px 22px 64px}
 h1{font-size:2rem;margin:0 0 6px}
-h1 span{color:#FF7A45}
-h2{font-size:1.2rem;margin:32px 0 8px;color:#FFB08F}
+h1 span{color:#38BDF8}
+h2{font-size:1.2rem;margin:32px 0 8px;color:#A5DCFA}
 p,li{color:#C9CBD6}
-a{color:#FF7A45}
+a{color:#38BDF8}
 .sub{color:#9A9DAD;margin:0 0 28px}
 .card{background:#181A21;border:1px solid #262935;border-radius:16px;padding:18px 20px;margin:18px 0}
 footer{margin-top:40px;font-size:.9rem;color:#7D8091}
+.brand{display:flex;align-items:center;gap:14px;margin:0 0 6px}
+.brand img{width:56px;height:56px}
+.brand h1{margin:0}
